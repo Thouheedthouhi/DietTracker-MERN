@@ -60,6 +60,15 @@ const userSchema = new mongoose.Schema(
       min: 500,
       max: 10000,
     },
+    customCalorieTarget: {
+      type: Number,
+      min: 500,
+      max: 10000,
+    },
+    useCustomTarget: {
+      type: Boolean,
+      default: false,
+    },
     macros: {
       protein: Number,
       carbs: Number,

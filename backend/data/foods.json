@@ -1,0 +1,471 @@
+[
+  {
+    "name": "Chicken Breast",
+    "calories": 165,
+    "protein": 31,
+    "carbs": 0,
+    "fat": 3.6,
+    "serving": "100g",
+    "category": "Meat & Poultry"
+  },
+  {
+    "name": "Salmon Fillet",
+    "calories": 208,
+    "protein": 25,
+    "carbs": 0,
+    "fat": 12,
+    "serving": "100g",
+    "category": "Fish & Seafood"
+  },
+  {
+    "name": "Brown Rice",
+    "calories": 112,
+    "protein": 2.6,
+    "carbs": 23,
+    "fat": 0.9,
+    "serving": "100g cooked",
+    "category": "Grains"
+  },
+  {
+    "name": "Quinoa",
+    "calories": 120,
+    "protein": 4.4,
+    "carbs": 22,
+    "fat": 1.9,
+    "serving": "100g cooked",
+    "category": "Grains"
+  },
+  {
+    "name": "Sweet Potato",
+    "calories": 86,
+    "protein": 1.6,
+    "carbs": 20,
+    "fat": 0.1,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Broccoli",
+    "calories": 34,
+    "protein": 2.8,
+    "carbs": 7,
+    "fat": 0.4,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Spinach",
+    "calories": 23,
+    "protein": 2.9,
+    "carbs": 3.6,
+    "fat": 0.4,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Avocado",
+    "calories": 160,
+    "protein": 2,
+    "carbs": 9,
+    "fat": 15,
+    "serving": "100g",
+    "category": "Fruits"
+  },
+  {
+    "name": "Banana",
+    "calories": 89,
+    "protein": 1.1,
+    "carbs": 23,
+    "fat": 0.3,
+    "serving": "100g",
+    "category": "Fruits"
+  },
+  {
+    "name": "Apple",
+    "calories": 52,
+    "protein": 0.3,
+    "carbs": 14,
+    "fat": 0.2,
+    "serving": "100g",
+    "category": "Fruits"
+  },
+ 
+ {
+    "name": "Greek Yogurt",
+    "calories": 59,
+    "protein": 10,
+    "carbs": 3.6,
+    "fat": 0.4,
+    "serving": "100g",
+    "category": "Dairy"
+  },
+  {
+    "name": "Whole Milk",
+    "calories": 61,
+    "protein": 3.2,
+    "carbs": 4.8,
+    "fat": 3.3,
+    "serving": "100ml",
+    "category": "Dairy"
+  },
+  {
+    "name": "Cheddar Cheese",
+    "calories": 403,
+    "protein": 25,
+    "carbs": 1.3,
+    "fat": 33,
+    "serving": "100g",
+    "category": "Dairy"
+  },
+  {
+    "name": "Eggs",
+    "calories": 155,
+    "protein": 13,
+    "carbs": 1.1,
+    "fat": 11,
+    "serving": "100g",
+    "category": "Dairy"
+  },
+  {
+    "name": "Almonds",
+    "calories": 579,
+    "protein": 21,
+    "carbs": 22,
+    "fat": 50,
+    "serving": "100g",
+    "category": "Nuts & Seeds"
+  },
+  {
+    "name": "Walnuts",
+    "calories": 654,
+    "protein": 15,
+    "carbs": 14,
+    "fat": 65,
+    "serving": "100g",
+    "category": "Nuts & Seeds"
+  },
+  {
+    "name": "Peanut Butter",
+    "calories": 588,
+    "protein": 25,
+    "carbs": 20,
+    "fat": 50,
+    "serving": "100g",
+    "category": "Nuts & Seeds"
+  },
+  {
+    "name": "Oats",
+    "calories": 389,
+    "protein": 17,
+    "carbs": 66,
+    "fat": 7,
+    "serving": "100g dry",
+    "category": "Grains"
+  },
+  {
+    "name": "Whole Wheat Bread",
+    "calories": 247,
+    "protein": 13,
+    "carbs": 41,
+    "fat": 4.2,
+    "serving": "100g",
+    "category": "Grains"
+  },
+  {
+    "name": "White Rice",
+    "calories": 130,
+    "protein": 2.7,
+    "carbs": 28,
+    "fat": 0.3,
+    "serving": "100g cooked",
+    "category": "Grains"
+  },
+  {
+    "name": "Pasta",
+    "calories": 131,
+    "protein": 5,
+    "carbs": 25,
+    "fat": 1.1,
+    "serving": "100g cooked",
+    "category": "Grains"
+  },
+  {
+    "name": "Lentils",
+    "calories": 116,
+    "protein": 9,
+    "carbs": 20,
+    "fat": 0.4,
+    "serving": "100g cooked",
+    "category": "Legumes"
+  },
+  {
+    "name": "Black Beans",
+    "calories": 132,
+    "protein": 8.9,
+    "carbs": 23,
+    "fat": 0.5,
+    "serving": "100g cooked",
+    "category": "Legumes"
+  },
+  {
+    "name": "Chickpeas",
+    "calories": 164,
+    "protein": 8.9,
+    "carbs": 27,
+    "fat": 2.6,
+    "serving": "100g cooked",
+    "category": "Legumes"
+  },
+  {
+    "name": "Tofu",
+    "calories": 76,
+    "protein": 8,
+    "carbs": 1.9,
+    "fat": 4.8,
+    "serving": "100g",
+    "category": "Plant Protein"
+  },
+  {
+    "name": "Ground Beef (85% lean)",
+    "calories": 250,
+    "protein": 26,
+    "carbs": 0,
+    "fat": 15,
+    "serving": "100g",
+    "category": "Meat & Poultry"
+  },
+  {
+    "name": "Turkey Breast",
+    "calories": 135,
+    "protein": 30,
+    "carbs": 0,
+    "fat": 1,
+    "serving": "100g",
+    "category": "Meat & Poultry"
+  },
+  {
+    "name": "Pork Tenderloin",
+    "calories": 143,
+    "protein": 26,
+    "carbs": 0,
+    "fat": 3.5,
+    "serving": "100g",
+    "category": "Meat & Poultry"
+  },
+  {
+    "name": "Tuna",
+    "calories": 144,
+    "protein": 30,
+    "carbs": 0,
+    "fat": 1,
+    "serving": "100g",
+    "category": "Fish & Seafood"
+  },
+  {
+    "name": "Shrimp",
+    "calories": 99,
+    "protein": 18,
+    "carbs": 0.2,
+    "fat": 1.4,
+    "serving": "100g",
+    "category": "Fish & Seafood"
+  },
+  {
+    "name": "Cod",
+    "calories": 82,
+    "protein": 18,
+    "carbs": 0,
+    "fat": 0.7,
+    "serving": "100g",
+    "category": "Fish & Seafood"
+  },
+  {
+    "name": "Orange",
+    "calories": 47,
+    "protein": 0.9,
+    "carbs": 12,
+    "fat": 0.1,
+    "serving": "100g",
+    "category": "Fruits"
+  },
+  {
+    "name": "Strawberries",
+    "calories": 32,
+    "protein": 0.7,
+    "carbs": 8,
+    "fat": 0.3,
+    "serving": "100g",
+    "category": "Fruits"
+  },
+  {
+    "name": "Blueberries",
+    "calories": 57,
+    "protein": 0.7,
+    "carbs": 14,
+    "fat": 0.3,
+    "serving": "100g",
+    "category": "Fruits"
+  },
+  {
+    "name": "Grapes",
+    "calories": 62,
+    "protein": 0.6,
+    "carbs": 16,
+    "fat": 0.2,
+    "serving": "100g",
+    "category": "Fruits"
+  },
+  {
+    "name": "Mango",
+    "calories": 60,
+    "protein": 0.8,
+    "carbs": 15,
+    "fat": 0.4,
+    "serving": "100g",
+    "category": "Fruits"
+  },
+  {
+    "name": "Pineapple",
+    "calories": 50,
+    "protein": 0.5,
+    "carbs": 13,
+    "fat": 0.1,
+    "serving": "100g",
+    "category": "Fruits"
+  },
+  {
+    "name": "Carrots",
+    "calories": 41,
+    "protein": 0.9,
+    "carbs": 10,
+    "fat": 0.2,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Bell Peppers",
+    "calories": 31,
+    "protein": 1,
+    "carbs": 7,
+    "fat": 0.3,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Tomatoes",
+    "calories": 18,
+    "protein": 0.9,
+    "carbs": 3.9,
+    "fat": 0.2,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Cucumber",
+    "calories": 16,
+    "protein": 0.7,
+    "carbs": 4,
+    "fat": 0.1,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Lettuce",
+    "calories": 15,
+    "protein": 1.4,
+    "carbs": 2.9,
+    "fat": 0.2,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Onions",
+    "calories": 40,
+    "protein": 1.1,
+    "carbs": 9,
+    "fat": 0.1,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Garlic",
+    "calories": 149,
+    "protein": 6.4,
+    "carbs": 33,
+    "fat": 0.5,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Mushrooms",
+    "calories": 22,
+    "protein": 3.1,
+    "carbs": 3.3,
+    "fat": 0.3,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Zucchini",
+    "calories": 17,
+    "protein": 1.2,
+    "carbs": 3.1,
+    "fat": 0.3,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Cauliflower",
+    "calories": 25,
+    "protein": 1.9,
+    "carbs": 5,
+    "fat": 0.3,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Asparagus",
+    "calories": 20,
+    "protein": 2.2,
+    "carbs": 3.9,
+    "fat": 0.1,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Green Beans",
+    "calories": 31,
+    "protein": 1.8,
+    "carbs": 7,
+    "fat": 0.2,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Kale",
+    "calories": 49,
+    "protein": 4.3,
+    "carbs": 9,
+    "fat": 0.9,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Brussels Sprouts",
+    "calories": 43,
+    "protein": 3.4,
+    "carbs": 9,
+    "fat": 0.3,
+    "serving": "100g",
+    "category": "Vegetables"
+  },
+  {
+    "name": "Cabbage",
+    "calories": 25,
+    "protein": 1.3,
+    "carbs": 6,
+    "fat": 0.1,
+    "serving": "100g",
+    "category": "Vegetables"
+  }
+]
